@@ -17397,5 +17397,167 @@
     "verifiedAt": "2026-09-23T17:07:00-04:00",
     "verificationMethod": "Actual first PDF page rendered during complete page-order review; full page preserved.",
     "scope": "Preview provenance only; whole-document verification is recorded in the Batch 6 intake audit."
+  },
+  "/ipp-docs/ipp-20261218-3b189719a379.pdf": {
+    "sourceSha256": "3b189719a379f4049f4f8376874d9dd00ecdb6c2fbe053922d4fd98ff5986648",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/3b189719a379f4049f4f8376874d9dd00ecdb6c2fbe053922d4fd98ff5986648.webp",
+    "previewSha256": "152a826545f088c9dabbb109163a1d898245d2863a8ac0ffcab0283dc45cfe0c",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-794b5d3c8323.pdf": {
+    "sourceSha256": "794b5d3c832374d36fb6f8330d8d7c7304c923db3134885c7aeae8199078c244",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/794b5d3c832374d36fb6f8330d8d7c7304c923db3134885c7aeae8199078c244.webp",
+    "previewSha256": "4c74154b82fc28fd1bc27812f14179d76251518d44e8562bb69e092c33b9cbcd",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-0545569a1fdb.pdf": {
+    "sourceSha256": "0545569a1fdbcc6e5f8c035711e967c02b963723ae7f5b53dfc23e1113e39f4c",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/0545569a1fdbcc6e5f8c035711e967c02b963723ae7f5b53dfc23e1113e39f4c.webp",
+    "previewSha256": "d5525b73aded9a7c693c46451a8003d97f240a5bd0e75f7f4178ce4290084417",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-02d414511a09.pdf": {
+    "sourceSha256": "02d414511a09798107e391acb5fb26dc9bbd6f9aa62713554a955208251388b5",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/02d414511a09798107e391acb5fb26dc9bbd6f9aa62713554a955208251388b5.webp",
+    "previewSha256": "9f048676e2ba23f9f7f80f2ac3b2bfdac843821d420eb538489b41e6f2aca7f5",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-296b69a831aa.pdf": {
+    "sourceSha256": "296b69a831aab725965b5ed2b8c1990c4a2e738ef7a657added3d2f441bda983",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/296b69a831aab725965b5ed2b8c1990c4a2e738ef7a657added3d2f441bda983.webp",
+    "previewSha256": "6b4de1e8bcda4eddc72382fd75897860dc09d997636699a609d999ff858d1208",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-7333ce3e11f9.pdf": {
+    "sourceSha256": "7333ce3e11f98856cc969e9ccb5fbe2907342acb7c349e7bb3fad627d395f8e4",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/7333ce3e11f98856cc969e9ccb5fbe2907342acb7c349e7bb3fad627d395f8e4.webp",
+    "previewSha256": "85d588fa43376eacac1018e2dd121f9743f8a417e9e412c46793ac951c22e79d",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-df7cc9c3fbc5.pdf": {
+    "sourceSha256": "df7cc9c3fbc5ac5f635c59bc36e4a68dc82a371341180132ca8229e16d46c40d",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/df7cc9c3fbc5ac5f635c59bc36e4a68dc82a371341180132ca8229e16d46c40d.webp",
+    "previewSha256": "842876b94afd74633787e325b18a19cc6ab19de998c49123f4bb0dd8a2f1855a",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-08c4f69c57ac.pdf": {
+    "sourceSha256": "08c4f69c57ac2e669d9a0185f5f6df53f07b9047393d96622f468ecbb637dd3b",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/08c4f69c57ac2e669d9a0185f5f6df53f07b9047393d96622f468ecbb637dd3b.webp",
+    "previewSha256": "7f5eadafe6cf9ed097a4f03d0179e0abcda7c097ee9de944fd6f7e06cc40ce3a",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-33a91432593d.pdf": {
+    "sourceSha256": "33a91432593def2bd5ab6e4f0de78a63eaf6db2c70586b31c3d3a4c54741c3a3",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/33a91432593def2bd5ab6e4f0de78a63eaf6db2c70586b31c3d3a4c54741c3a3.webp",
+    "previewSha256": "544bf0e99fc9548a1da08f11855e2348e13a1cb0d30f69f769541da34237779a",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-0ac8a59751cc.pdf": {
+    "sourceSha256": "0ac8a59751ccfecc731999e2296c1af0a180ae2283f6333051fdce370c30c493",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/0ac8a59751ccfecc731999e2296c1af0a180ae2283f6333051fdce370c30c493.webp",
+    "previewSha256": "93bd5abf8f7d9066dd8e6499500dc4f7bbff4ec4de8c6514ba0104de07121406",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-fc4887f0388f.pdf": {
+    "sourceSha256": "fc4887f0388f540122d03ca78fb5046297f818aead295d58039bdb4a0bbab55b",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/fc4887f0388f540122d03ca78fb5046297f818aead295d58039bdb4a0bbab55b.webp",
+    "previewSha256": "46dcd6f2456a4540adf8608f70c11bfb9f2e70bf8b7dd57fc0005cdcfdf6aa56",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-d176b5a5a1db.pdf": {
+    "sourceSha256": "d176b5a5a1db07ce9618abedff4544cb5111171a78081327ae4c99e831dbe9bb",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/d176b5a5a1db07ce9618abedff4544cb5111171a78081327ae4c99e831dbe9bb.webp",
+    "previewSha256": "ba8e539a793909f286a47b2cc37aa94275eaa00d67d03880367eaf650b321698",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-de43074433ff.pdf": {
+    "sourceSha256": "de43074433ff7a74dd8ebc1fd6e5cbcd479109d94838420a956b2d1f54a4db38",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/de43074433ff7a74dd8ebc1fd6e5cbcd479109d94838420a956b2d1f54a4db38.webp",
+    "previewSha256": "af452f1004c36a2d25ab31e470f3eec1f48021f911cd859ac4707c8b06009e40",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-81a1f10803b0.pdf": {
+    "sourceSha256": "81a1f10803b0230cb514d71c88183b0267039a7d58777fc903ffcb52af47f1e4",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/81a1f10803b0230cb514d71c88183b0267039a7d58777fc903ffcb52af47f1e4.webp",
+    "previewSha256": "a36ee2fb794badbb54950661a770723e2701558c41177b384c6ecec88b0d5ebe",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-1efc47f8862a.pdf": {
+    "sourceSha256": "1efc47f8862a4f13e854beb7f5df753306934b864566413d7ed5f4807263f7cb",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/1efc47f8862a4f13e854beb7f5df753306934b864566413d7ed5f4807263f7cb.webp",
+    "previewSha256": "a1c9121c96914b5d892773ed7ccdf512e43565820145a0b011a1b683e61328ae",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-90fabd14b8f8.pdf": {
+    "sourceSha256": "90fabd14b8f87da014428cc090094d0af04d7bf0b90b3665dcbca440cd9b9554",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/90fabd14b8f87da014428cc090094d0af04d7bf0b90b3665dcbca440cd9b9554.webp",
+    "previewSha256": "de59d59d6b72a71fe73698f822166dedf8f19aa5fecee18cd45a8409dc8e732e",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-160a73f2e6d2.pdf": {
+    "sourceSha256": "160a73f2e6d24e54680edb9c17f92ecc53c8a76ead2449e432d127fcb4a5e583",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/160a73f2e6d24e54680edb9c17f92ecc53c8a76ead2449e432d127fcb4a5e583.webp",
+    "previewSha256": "a408d1e990b6c60e0d2684123a899c92f5f7bb160c4d13c88b295338e6ba4217",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
+  },
+  "/ipp-docs/ipp-20261218-3c1b13160640.pdf": {
+    "sourceSha256": "3c1b13160640e97260c684b8101b9d6e5fda9b3c854740b66bb4dfbf2d608dbb",
+    "page": 1,
+    "preview": "/first-page-previews/by-sha256/3c1b13160640e97260c684b8101b9d6e5fda9b3c854740b66bb4dfbf2d608dbb.webp",
+    "previewSha256": "f10b6921abed6ab61bedcd56c744523486b82462e4c5c33803e22cdbffc429c4",
+    "verifiedAt": "2026-12-18",
+    "verificationMethod": "Poppler rendering of original PDF page 1; source bytes and SHA-256 verified.",
+    "scope": "First-page preview only."
   }
 }

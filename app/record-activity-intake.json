@@ -1,0 +1,185 @@
+{
+  "basis": "Original GitHub upload activity; exact source bytes unchanged. Distinct dated versions are separate NEW originals; subsequent substantive revision to an existing catalog identity is UPDATED.",
+  "records": [
+    {
+      "id": "ipp-20261218-3b189719a379",
+      "url": "/ipp-docs/ipp-20261218-3b189719a379.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-3b189719a379.pdf",
+      "sha256": "3b189719a379f4049f4f8376874d9dd00ecdb6c2fbe053922d4fd98ff5986648",
+      "addedAt": "2026-12-18T23:07:19Z",
+      "uploadCommit": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-794b5d3c8323",
+      "url": "/ipp-docs/ipp-20261218-794b5d3c8323.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-794b5d3c8323.pdf",
+      "sha256": "794b5d3c832374d36fb6f8330d8d7c7304c923db3134885c7aeae8199078c244",
+      "addedAt": "2026-12-18T23:07:19Z",
+      "uploadCommit": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-0545569a1fdb",
+      "url": "/ipp-docs/ipp-20261218-0545569a1fdb.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-0545569a1fdb.pdf",
+      "sha256": "0545569a1fdbcc6e5f8c035711e967c02b963723ae7f5b53dfc23e1113e39f4c",
+      "addedAt": "2026-12-18T23:07:19Z",
+      "uploadCommit": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-02d414511a09",
+      "url": "/ipp-docs/ipp-20261218-02d414511a09.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-02d414511a09.pdf",
+      "sha256": "02d414511a09798107e391acb5fb26dc9bbd6f9aa62713554a955208251388b5",
+      "addedAt": "2026-12-18T23:07:19Z",
+      "uploadCommit": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-296b69a831aa",
+      "url": "/ipp-docs/ipp-20261218-296b69a831aa.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-296b69a831aa.pdf",
+      "sha256": "296b69a831aab725965b5ed2b8c1990c4a2e738ef7a657added3d2f441bda983",
+      "addedAt": "2026-12-18T23:07:19Z",
+      "uploadCommit": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-7333ce3e11f9",
+      "url": "/ipp-docs/ipp-20261218-7333ce3e11f9.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-7333ce3e11f9.pdf",
+      "sha256": "7333ce3e11f98856cc969e9ccb5fbe2907342acb7c349e7bb3fad627d395f8e4",
+      "addedAt": "2026-12-18T23:07:19Z",
+      "uploadCommit": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-df7cc9c3fbc5",
+      "url": "/ipp-docs/ipp-20261218-df7cc9c3fbc5.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-df7cc9c3fbc5.pdf",
+      "sha256": "df7cc9c3fbc5ac5f635c59bc36e4a68dc82a371341180132ca8229e16d46c40d",
+      "addedAt": "2026-12-18T23:10:44Z",
+      "uploadCommit": "2bf5e976a747ecc7c2931f7cb510e8121a2e4e9b",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-08c4f69c57ac",
+      "url": "/ipp-docs/ipp-20261218-08c4f69c57ac.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-08c4f69c57ac.pdf",
+      "sha256": "08c4f69c57ac2e669d9a0185f5f6df53f07b9047393d96622f468ecbb637dd3b",
+      "addedAt": "2026-12-18T23:10:44Z",
+      "uploadCommit": "2bf5e976a747ecc7c2931f7cb510e8121a2e4e9b",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-33a91432593d",
+      "url": "/ipp-docs/ipp-20261218-33a91432593d.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-33a91432593d.pdf",
+      "sha256": "33a91432593def2bd5ab6e4f0de78a63eaf6db2c70586b31c3d3a4c54741c3a3",
+      "addedAt": "2026-12-18T23:10:44Z",
+      "uploadCommit": "2bf5e976a747ecc7c2931f7cb510e8121a2e4e9b",
+      "label": "NEW"
+    },
+    {
+      "id": "reference-20261218-1ebc1f20d579",
+      "url": "https://raw.githubusercontent.com/BLAXWATER/cadillac-pfas-event-trace/5a9bfbef5422a2fd9330f7ef6149dc688056bd69/docs/2026-05-19_MiEnviro_HQN-NX4Y-ZMB09_Original_Discharge_Record.json",
+      "sourcePath": "docs/2026-05-19_MiEnviro_HQN-NX4Y-ZMB09_Original_Discharge_Record.json",
+      "sha256": "1ebc1f20d5793c765cc9c50b166643810e6fa07bc937c80d057259be8ec4cb71",
+      "addedAt": "2026-12-18T23:11:02Z",
+      "uploadCommit": "5a9bfbef5422a2fd9330f7ef6149dc688056bd69",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-0ac8a59751cc",
+      "url": "/ipp-docs/ipp-20261218-0ac8a59751cc.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-0ac8a59751cc.pdf",
+      "sha256": "0ac8a59751ccfecc731999e2296c1af0a180ae2283f6333051fdce370c30c493",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-fc4887f0388f",
+      "url": "/ipp-docs/ipp-20261218-fc4887f0388f.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-fc4887f0388f.pdf",
+      "sha256": "fc4887f0388f540122d03ca78fb5046297f818aead295d58039bdb4a0bbab55b",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-d176b5a5a1db",
+      "url": "/ipp-docs/ipp-20261218-d176b5a5a1db.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-d176b5a5a1db.pdf",
+      "sha256": "d176b5a5a1db07ce9618abedff4544cb5111171a78081327ae4c99e831dbe9bb",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-de43074433ff",
+      "url": "/ipp-docs/ipp-20261218-de43074433ff.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-de43074433ff.pdf",
+      "sha256": "de43074433ff7a74dd8ebc1fd6e5cbcd479109d94838420a956b2d1f54a4db38",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-81a1f10803b0",
+      "url": "/ipp-docs/ipp-20261218-81a1f10803b0.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-81a1f10803b0.pdf",
+      "sha256": "81a1f10803b0230cb514d71c88183b0267039a7d58777fc903ffcb52af47f1e4",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "reference-20261218-8348491c2895",
+      "url": "https://raw.githubusercontent.com/BLAXWATER/cadillac-pfas-event-trace/5cedb0d9d52aa7c848f0b50ad532165a7fabcb6f/docs/2026-11_EPA_Northernaire_Kysor_PFAS_Update_Original.html",
+      "sourcePath": "docs/2026-11_EPA_Northernaire_Kysor_PFAS_Update_Original.html",
+      "sha256": "8348491c2895df07cb6f6544fb33731c51b8ed63e06863e9b795682ab66a0cb9",
+      "addedAt": "2026-12-18T23:15:30Z",
+      "uploadCommit": "5cedb0d9d52aa7c848f0b50ad532165a7fabcb6f",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-1efc47f8862a",
+      "url": "/ipp-docs/ipp-20261218-1efc47f8862a.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-1efc47f8862a.pdf",
+      "sha256": "1efc47f8862a4f13e854beb7f5df753306934b864566413d7ed5f4807263f7cb",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-90fabd14b8f8",
+      "url": "/ipp-docs/ipp-20261218-90fabd14b8f8.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-90fabd14b8f8.pdf",
+      "sha256": "90fabd14b8f87da014428cc090094d0af04d7bf0b90b3665dcbca440cd9b9554",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-160a73f2e6d2",
+      "url": "/ipp-docs/ipp-20261218-160a73f2e6d2.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-160a73f2e6d2.pdf",
+      "sha256": "160a73f2e6d24e54680edb9c17f92ecc53c8a76ead2449e432d127fcb4a5e583",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    },
+    {
+      "id": "ipp-20261218-3c1b13160640",
+      "url": "/ipp-docs/ipp-20261218-3c1b13160640.pdf",
+      "sourcePath": "public/ipp-docs/ipp-20261218-3c1b13160640.pdf",
+      "sha256": "3c1b13160640e97260c684b8101b9d6e5fda9b3c854740b66bb4dfbf2d608dbb",
+      "addedAt": "2026-12-18T23:15:05Z",
+      "uploadCommit": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+      "label": "NEW"
+    }
+  ]
+}

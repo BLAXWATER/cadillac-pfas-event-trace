@@ -1,5 +1,5 @@
 {
-  "basis": "Site record/source change history; not historical document dates. Five rolling 24-hour days.",
+  "basis": "Site record/source change history; not historical document dates. Fifteen rolling 24-hour days.",
   "records": {
     "/biosolids-docs/032-58c5fd24e5f9.pdf": {
       "updatedAt": "2026-09-23T16:45:50-04:00",
@@ -175,6 +175,78 @@
       "addedAt": "2026-09-23T14:32:21-04:00",
       "fingerprint": "aca3a997254ad6804ef0a8bce5e9ed455daa0037ff10531e3491647084ec8858"
     },
+    "/ipp-docs/ipp-20261218-02d414511a09.pdf": {
+      "addedAt": "2026-12-18T23:07:19Z",
+      "fingerprint": "56c2e6ef82d762bd0ae540234078ebc0130c1771455ded8acc478ee8c7ce6e43"
+    },
+    "/ipp-docs/ipp-20261218-0545569a1fdb.pdf": {
+      "addedAt": "2026-12-18T23:07:19Z",
+      "fingerprint": "435de5361b3e4f22c6bb64d5ad80ecc7e76425a795e4fe558cc8c240c253dec1"
+    },
+    "/ipp-docs/ipp-20261218-08c4f69c57ac.pdf": {
+      "addedAt": "2026-12-18T23:10:44Z",
+      "fingerprint": "b363950251e6229ccbb6216e8d078aac3c2d46513324cca3de10ac81ad8591b0"
+    },
+    "/ipp-docs/ipp-20261218-0ac8a59751cc.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "b81940fefd454229dc9cc0cf15a979bd9976496966f7056bb3fd7b6282a386e3"
+    },
+    "/ipp-docs/ipp-20261218-160a73f2e6d2.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "d0e1ed4d85e80adc338cc0f409dc536b7355d2dbd012bd076d557a98fda921b0"
+    },
+    "/ipp-docs/ipp-20261218-1efc47f8862a.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "882f9f7cd9270e60c71e7e70cd65b2bc562a04398dcd2eed7728e3976850dde1"
+    },
+    "/ipp-docs/ipp-20261218-296b69a831aa.pdf": {
+      "addedAt": "2026-12-18T23:07:19Z",
+      "fingerprint": "452aa9a4d2e3b5555bc1767d691e0b93641536f30c3366ee14c4137cda3a19ac"
+    },
+    "/ipp-docs/ipp-20261218-33a91432593d.pdf": {
+      "addedAt": "2026-12-18T23:10:44Z",
+      "fingerprint": "fb68fe5ef61e7298dd97f4df4af0ab530057762721c326bb02af51a76fb18dd9"
+    },
+    "/ipp-docs/ipp-20261218-3b189719a379.pdf": {
+      "addedAt": "2026-12-18T23:07:19Z",
+      "fingerprint": "13f9cfcf29cb8596bf0e89248ad2c718a54fdeeefc63ca018824626e85322892"
+    },
+    "/ipp-docs/ipp-20261218-3c1b13160640.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "1209802b5a8c2d912b85162f50dacbd60968671e85d594fa6969e7c474d41356"
+    },
+    "/ipp-docs/ipp-20261218-7333ce3e11f9.pdf": {
+      "addedAt": "2026-12-18T23:07:19Z",
+      "fingerprint": "36884c7bf533ae466215efca877c69b53623807d19f58289802ed8b6ba2dd0e1"
+    },
+    "/ipp-docs/ipp-20261218-794b5d3c8323.pdf": {
+      "addedAt": "2026-12-18T23:07:19Z",
+      "fingerprint": "10d336372ef223b6bfd981bdfadcc2044e7f8613fe1a0e4930141ca089c23e96"
+    },
+    "/ipp-docs/ipp-20261218-81a1f10803b0.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "3995e8fc10d34bd52c95fb7222c94ce1986a55d6f2338c580ccc9dbb76cc95c0"
+    },
+    "/ipp-docs/ipp-20261218-90fabd14b8f8.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "93c70ab4c2c3686f46970e69e186c2f3a92932d9624977603a0ca29cfa27edb9"
+    },
+    "/ipp-docs/ipp-20261218-d176b5a5a1db.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "18c83421566c5d8f8e55788ebfe54d93860449c30d49b85931e3b8b4467a192d"
+    },
+    "/ipp-docs/ipp-20261218-de43074433ff.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "81255f8632df137f7dcdc3042f1d72237328fabd344d7c0b9d67eae0072d8c81"
+    },
+    "/ipp-docs/ipp-20261218-df7cc9c3fbc5.pdf": {
+      "addedAt": "2026-12-18T23:10:44Z",
+      "fingerprint": "8ed4928bf88e4ec1fdda78680641d8549d79dd6896d1ef397c4fd3690218a555"
+    },
+    "/ipp-docs/ipp-20261218-fc4887f0388f.pdf": {
+      "addedAt": "2026-12-18T23:15:05Z",
+      "fingerprint": "a7e3b04abb706b7395c096842a3a8ca7836bde810b04e393d743eb113863d329"
+    },
     "/lab-docs/041-b6acc1cf09fd.pdf": {
       "updatedAt": "2026-09-21T14:09:05-04:00",
       "fingerprint": "cea96054dc053bfc60019a9d118537590f9ca2a4a19c2677db42e58cad3e2755"
@@ -202,6 +274,14 @@
     "https://mrwa.org/wp-content/uploads/repository/MuskegonManagementPlan.pdf": {
       "addedAt": "2026-09-20T18:01:17-04:00",
       "fingerprint": "a44b3fce63f66dd9fe4f102e7115ebc924ab3bdfd61f455578cdb6117bd37c27"
+    },
+    "https://raw.githubusercontent.com/BLAXWATER/cadillac-pfas-event-trace/5a9bfbef5422a2fd9330f7ef6149dc688056bd69/docs/2026-05-19_MiEnviro_HQN-NX4Y-ZMB09_Original_Discharge_Record.json": {
+      "addedAt": "2026-12-18T23:11:02Z",
+      "fingerprint": "aea0bc9c0b4ec357ae2e4ea7e2efd9e9bef7cbed408c1bb80f90b536c1df329f"
+    },
+    "https://raw.githubusercontent.com/BLAXWATER/cadillac-pfas-event-trace/5cedb0d9d52aa7c848f0b50ad532165a7fabcb6f/docs/2026-11_EPA_Northernaire_Kysor_PFAS_Update_Original.html": {
+      "addedAt": "2026-12-18T23:15:30Z",
+      "fingerprint": "8b1b7597b778a826877b7f5be50a83b30969f7aa57f399003f71d59d345473ae"
     }
   }
 }

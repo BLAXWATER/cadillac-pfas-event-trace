@@ -7,6 +7,25 @@ const repositoryAssetCommit = "07c302dfa7d4d686ef72973070bcd81667757ba3";
 // that still contains the original file; the two paths that have no public
 // commit remain bundled by bundled-public-assets.ts.
 const legacyRepositoryCommits: Record<string, string> = {
+  "/ipp-docs/ipp-20261218-3b189719a379.pdf": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+  "/ipp-docs/ipp-20261218-794b5d3c8323.pdf": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+  "/ipp-docs/ipp-20261218-0545569a1fdb.pdf": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+  "/ipp-docs/ipp-20261218-02d414511a09.pdf": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+  "/ipp-docs/ipp-20261218-296b69a831aa.pdf": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+  "/ipp-docs/ipp-20261218-7333ce3e11f9.pdf": "27ff890c71104d6fc2faf1b892f8020860eff3a8",
+  "/ipp-docs/ipp-20261218-df7cc9c3fbc5.pdf": "2bf5e976a747ecc7c2931f7cb510e8121a2e4e9b",
+  "/ipp-docs/ipp-20261218-08c4f69c57ac.pdf": "2bf5e976a747ecc7c2931f7cb510e8121a2e4e9b",
+  "/ipp-docs/ipp-20261218-33a91432593d.pdf": "2bf5e976a747ecc7c2931f7cb510e8121a2e4e9b",
+  "/ipp-docs/ipp-20261218-0ac8a59751cc.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-fc4887f0388f.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-d176b5a5a1db.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-de43074433ff.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-81a1f10803b0.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-1efc47f8862a.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-90fabd14b8f8.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-160a73f2e6d2.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+  "/ipp-docs/ipp-20261218-3c1b13160640.pdf": "e7160a2f074ef69b7306febf2f7329552a943bd3",
+
   // The four May 2018 timeline citations use a relative path. Match the
   // catalog's byte-verified original; the default archive revision returns 404.
   "/findings-docs/045-25d3c10b9ea8.pdf": "4535081d2398301cd01bb92501f2fc2e1a83e3ed",

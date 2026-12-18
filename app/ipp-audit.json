@@ -1,9 +1,9 @@
 {
   "stats": {
     "sourceFilesReviewed": 319,
-    "finalDistinctRecords": 157,
+    "finalDistinctRecords": 177,
     "exactPublishedDuplicatesSuppressed": 21,
-    "publishedBytes": 80920669,
+    "publishedBytes": 88246050,
     "batchCopiesReviewed": 310,
     "batchExactDuplicateCopiesCollapsed": 139,
     "batchSameContentVariantsCollapsed": 2,
@@ -81,6 +81,10 @@
     {
       "name": "08-26-2021 Cadillac WWTP IPP Compliance Inspection Report.pdf",
       "reason": "Retained as a distinct 19-page EGLE IPP inspection record. Its date, inspection period, page count, normalized text and content differ from the seven-page 2015 pretreatment pre-inspection report already in the library."
+    },
+    {
+      "name": "December 18, 2026 original City records",
+      "reason": "18 original City PDFs; distinct checksums, no duplicate sources. Original bytes remain unchanged."
     }
   ]
 }

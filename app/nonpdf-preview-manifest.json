@@ -793,5 +793,15 @@
     "preview": "/first-page-previews/nonpdf/7cacdb3de1e5ca0f7822dd479d6dae32d8e2d311138a410efae2b0c1a0178a70.webp",
     "label": "Original source image",
     "sourceSha256": "7cacdb3de1e5ca0f7822dd479d6dae32d8e2d311138a410efae2b0c1a0178a70"
+  },
+  "/BLAXWATER/cadillac-pfas-event-trace/5a9bfbef5422a2fd9330f7ef6149dc688056bd69/docs/2026-05-19_MiEnviro_HQN-NX4Y-ZMB09_Original_Discharge_Record.json": {
+    "preview": "/first-page-previews/by-sha256/1ebc1f20d5793c765cc9c50b166643810e6fa07bc937c80d057259be8ec4cb71.webp",
+    "label": "Content excerpt from original file (not original page layout)",
+    "sourceSha256": "1ebc1f20d5793c765cc9c50b166643810e6fa07bc937c80d057259be8ec4cb71"
+  },
+  "/BLAXWATER/cadillac-pfas-event-trace/5cedb0d9d52aa7c848f0b50ad532165a7fabcb6f/docs/2026-11_EPA_Northernaire_Kysor_PFAS_Update_Original.html": {
+    "preview": "/first-page-previews/by-sha256/8348491c2895df07cb6f6544fb33731c51b8ed63e06863e9b795682ab66a0cb9.webp",
+    "label": "Content excerpt from original file (not original page layout)",
+    "sourceSha256": "8348491c2895df07cb6f6544fb33731c51b8ed63e06863e9b795682ab66a0cb9"
   }
 }

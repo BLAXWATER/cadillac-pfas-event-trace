@@ -4387,7 +4387,7 @@ export default function Home() {
                       </div>
                       <div className="trace-spine" aria-hidden="true"><div className="trace-node"><Icon /></div>{index < events.length - 1 && <div className="trace-line" />}</div>
                       <div className="event-card">
-                        <div className="event-topline"><Badge variant="outline" className="kind-badge">{item.label}</Badge><span className="category-code">{event.category}</span><RecordActivityBadge urls={event.sources.map((source) => source.url)} /></div>
+                        <div className="event-topline"><Badge variant="outline" className="kind-badge">{item.label}</Badge><span className="category-code">{event.category}</span><RecordActivityBadge block urls={event.sources.map((source) => source.url)} /></div>
                         <div className="timestamp-ribbon"><span>DATE</span><strong>{event.date}</strong><i>TIME</i><strong>{event.time}</strong></div>
                         <h3
                           title={event.title}
@@ -4411,7 +4411,7 @@ export default function Home() {
 
         <section className="document-library" data-archive-id="dmr" aria-labelledby="document-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">DISCHARGE MONITORING ARCHIVE</p><h2 id="document-library-title">Search {dmrDocuments.length} DMR and QA records</h2></div>
+            <div><p className="eyebrow">DISCHARGE MONITORING ARCHIVE</p><h2 id="document-library-title">Search {dmrDocuments.length} DMR and QA records</h2><RecordActivityBadge block urls={dmrDocuments.map((document) => document.url)} /></div>
             <p>The supplied Cadillac WWTP collection is preserved here as downloadable source files. Original filenames remain visible for provenance, while only confirmed content duplicates are suppressed.</p>
           </div>
           <details className="audit-details archive-audit" data-audit="new-folder-dmr-intake">
@@ -4451,7 +4451,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="npdes" aria-labelledby="permit-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 02 · NPDES PERMITS &amp; PERMIT ISSUANCE</p><h2 id="permit-library-title">Search {npdesDocuments.length} verified permit records</h2></div>
+            <div><p className="eyebrow">CATEGORY 02 · NPDES PERMITS &amp; PERMIT ISSUANCE</p><h2 id="permit-library-title">Search {npdesDocuments.length} verified permit records</h2><RecordActivityBadge block urls={npdesDocuments.map((document) => document.url)} /></div>
             <p>Applications, draft and final permits, WQBEL reviews, public notices, certifications, correspondence and original email-message files are preserved here. Only records proven equivalent by content and rendering are suppressed.</p>
           </div>
           <div className="reference-summary" aria-label="NPDES permit archive audit summary">
@@ -4486,7 +4486,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="ipp" aria-labelledby="ipp-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 04 · INDUSTRIAL PRETREATMENT &amp; SIU RECORDS</p><h2 id="ipp-library-title">Search {ippDocuments.length} verified IPP records</h2></div>
+            <div><p className="eyebrow">CATEGORY 04 · INDUSTRIAL PRETREATMENT &amp; SIU RECORDS</p><h2 id="ipp-library-title">Search {ippDocuments.length} verified IPP records</h2><RecordActivityBadge block urls={ippDocuments.map((document) => document.url)} /></div>
             <p>The verified archive now spans annual IPP reports, SNC notices, industrial-user records, POTW monitoring and oversight tables, SIU/CIU inventories, MAHL/local-limit packages, corrective-action correspondence and program revisions. OCR was used only to locate text in scanned pages; reported fields were verified against rendered originals.</p>
           </div>
           <div className="reference-summary" aria-label="Industrial pretreatment archive audit summary">
@@ -4537,7 +4537,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="pfas" aria-labelledby="pfas-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">PFAS MONITORING · VERIFIED AUGUST 28, 2026</p><h2 id="pfas-library-title">Search {pfasDocuments.length} verified PFAS records</h2></div>
+            <div><p className="eyebrow">PFAS MONITORING · VERIFIED AUGUST 28, 2026</p><h2 id="pfas-library-title">Search {pfasDocuments.length} verified PFAS records</h2><RecordActivityBadge block urls={pfasDocuments.map((document) => document.url)} /></div>
             <p>This category preserves PFAS results workbooks and tables, effluent and biosolids laboratory reports, electronic data deliverables, QA/QC packages, dated maps, agency updates, response plans and clearly labeled contextual records. Related files remain separate when they carry distinct analytical or evidentiary content.</p>
           </div>
           <div className="reference-summary" aria-label="PFAS monitoring archive audit summary">
@@ -4572,7 +4572,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="biosolids" aria-labelledby="biosolids-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 05 · BIOSOLIDS &amp; LAND APPLICATION · VERIFIED AUGUST 27, 2026</p><h2 id="biosolids-library-title">Search {biosolidsDocuments.length} verified biosolids records</h2></div>
+            <div><p className="eyebrow">CATEGORY 05 · BIOSOLIDS &amp; LAND APPLICATION · VERIFIED AUGUST 27, 2026</p><h2 id="biosolids-library-title">Search {biosolidsDocuments.length} verified biosolids records</h2><RecordActivityBadge block urls={biosolidsDocuments.map((document) => document.url)} /></div>
             <p>This category preserves laboratory packages, land-application sites, as-applied workbooks, certifications, residuals-management-plan records, operational calculations, audit correspondence and field photographs. It also indexes the photographed note reporting an approximately 22,000-gallon biosolids overflow, without inferring migration or impact beyond the source.</p>
           </div>
           <div className="reference-summary" aria-label="Biosolids and land-application archive audit summary">
@@ -4607,7 +4607,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="lab" aria-labelledby="lab-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 06 · LAB RESULTS &amp; SAMPLING · VERIFIED AUGUST 27, 2026</p><h2 id="lab-library-title">Search {labDocuments.length} verified laboratory records</h2></div>
+            <div><p className="eyebrow">CATEGORY 06 · LAB RESULTS &amp; SAMPLING · VERIFIED AUGUST 27, 2026</p><h2 id="lab-library-title">Search {labDocuments.length} verified laboratory records</h2><RecordActivityBadge block urls={labDocuments.map((document) => document.url)} /></div>
             <p>This category preserves analytical reports, whole-effluent-toxicity studies, chain-of-custody and field sheets, exceedance records, method reviews, mercury monitoring, and biosolids or pathogen results. Similar templates remain separate when the monitoring date, sample, analyte, method, revision or reported result differs.</p>
           </div>
           <div className="reference-summary" aria-label="Laboratory results and sampling archive audit summary">
@@ -4642,7 +4642,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="wexford" aria-labelledby="wexford-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 12 · WEXFORD LANDFILL &amp; RULE 2210(y) RECORDS</p><h2 id="wexford-library-title">Search {wexfordDocuments.length} verified records</h2></div>
+            <div><p className="eyebrow">CATEGORY 12 · WEXFORD LANDFILL &amp; RULE 2210(y) RECORDS</p><h2 id="wexford-library-title">Search {wexfordDocuments.length} verified records</h2><RecordActivityBadge block urls={wexfordDocuments.map((document) => document.url)} /></div>
             <p>This source set preserves the groundwater-discharge, landfill-gas, air-permit, compliance, county, leachate, stormwater and site-history record. Exact matches already indexed elsewhere are reused instead of republished, while substantive revisions remain available separately.</p>
           </div>
           <div className="reference-summary" aria-label="Wexford landfill archive audit summary">
@@ -4686,7 +4686,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="compliance" aria-labelledby="compliance-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 08 · COMPLIANCE &amp; ENFORCEMENT · VERIFIED AUGUST 27, 2026</p><h2 id="compliance-library-title">Search {complianceDocuments.length} verified compliance records</h2></div>
+            <div><p className="eyebrow">CATEGORY 08 · COMPLIANCE &amp; ENFORCEMENT · VERIFIED AUGUST 27, 2026</p><h2 id="compliance-library-title">Search {complianceDocuments.length} verified compliance records</h2><RecordActivityBadge block urls={complianceDocuments.map((document) => document.url)} /></div>
             <p>This category preserves agency evaluations, violation notices, significant noncompliance (SNC) material, spill and bypass notifications, exceedance reports, correspondence, source-order extracts and photographed attachments. Every supplied page was read with embedded text or OCR; only records already preserved elsewhere and analyst-authored derivative reports are excluded.</p>
           </div>
           <div className="reference-summary" aria-label="Compliance and enforcement archive audit summary">
@@ -4735,7 +4735,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="correspondence" aria-labelledby="correspondence-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 09 · CORRESPONDENCE &amp; LETTERS · VERIFIED AUGUST 28, 2026</p><h2 id="correspondence-library-title">Search {correspondenceDocuments.length} verified correspondence records</h2></div>
+            <div><p className="eyebrow">CATEGORY 09 · CORRESPONDENCE &amp; LETTERS · VERIFIED AUGUST 28, 2026</p><h2 id="correspondence-library-title">Search {correspondenceDocuments.length} verified correspondence records</h2><RecordActivityBadge block urls={correspondenceDocuments.map((document) => document.url)} /></div>
             <p>This category preserves regulatory email chains, transmittal letters, permit-development discussions, PFAS and biosolids correspondence, compliance notices, Wexford Landfill filings and the original spill scan. Every page was checked through its text layer or OCR; exact copies already indexed elsewhere are reused through site-wide search.</p>
           </div>
           <div className="reference-summary" aria-label="Correspondence and letters archive audit summary">
@@ -4770,7 +4770,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="process-site" aria-labelledby="process-site-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 10 · PROCESS &amp; SITE DOCUMENTS · VERIFIED AUGUST 31, 2026</p><h2 id="process-site-library-title">Search {processSiteRecords.length} verified process and site records</h2></div>
+            <div><p className="eyebrow">CATEGORY 10 · PROCESS &amp; SITE DOCUMENTS · VERIFIED AUGUST 31, 2026</p><h2 id="process-site-library-title">Search {processSiteRecords.length} verified process and site records</h2><RecordActivityBadge block urls={processSiteRecords.map((document) => document.url)} /></div>
             <p>This category preserves plant process-flow drawings, site and sewer-line plans, operational digester and flow data, facility history and mapping, a historical plant brochure, classification material and county records concerning landfill infrastructure. Every supplied page was checked through its text layer or OCR; exact copies already indexed elsewhere are reused through site-wide search.</p>
           </div>
           <div className="reference-summary" aria-label="Process and site documents archive audit summary">
@@ -4820,7 +4820,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="form-submissions" aria-labelledby="form-submission-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 11 · ONLINE FORM SUBMISSIONS · VERIFIED AUGUST 28, 2026</p><h2 id="form-submission-library-title">Search {formSubmissionDocuments.length} verified portal submissions</h2></div>
+            <div><p className="eyebrow">CATEGORY 11 · ONLINE FORM SUBMISSIONS · VERIFIED AUGUST 28, 2026</p><h2 id="form-submission-library-title">Search {formSubmissionDocuments.length} verified portal submissions</h2><RecordActivityBadge block urls={formSubmissionDocuments.map((document) => document.url)} /></div>
             <p>MiWaters and MiEnviro copies of record are organized by submission date, form title, submission ID and version. Each record has been reviewed and placed in a content-based subtype within this Category 11 catalog: PFAS effluent and biosolids monitoring, IPP and biosolids annual reports, compliance responses, certifications, approvals, stormwater forms and a discharge report. Every supplied page was read through embedded text or OCR, and corrected versions remain separate from true duplicate exports.</p>
           </div>
           <div className="reference-summary" aria-label="Online form submissions archive audit summary">
@@ -4855,7 +4855,7 @@ export default function Home() {
 
         <section className="document-library permit-library" data-archive-id="supplemental" aria-labelledby="supplemental-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CROSS-CATEGORY ADDITIONS · SOURCE-LINKED RECORDS</p><h2 id="supplemental-library-title">Search {supplementalDocuments.length} added records</h2></div>
+            <div><p className="eyebrow">CROSS-CATEGORY ADDITIONS · SOURCE-LINKED RECORDS</p><h2 id="supplemental-library-title">Search {supplementalDocuments.length} added records</h2><RecordActivityBadge block urls={supplementalDocuments.map((document) => document.url)} /></div>
             <p>These additions span federal compliance, landfill operations, civic actions, audited finances, historical groundwater context and response planning. Primary records, historical context and secondary research are explicitly distinguished; related records remain separate when their official edition, content or evidentiary role differs.</p>
           </div>
           <div className="reference-summary" aria-label="Cross-category additions audit summary">
@@ -4898,7 +4898,7 @@ export default function Home() {
 
         <section className="document-library reference-library" data-archive-id="reference" aria-labelledby="reference-library-title">
           <div className="evidence-heading">
-            <div><p className="eyebrow">CATEGORY 00 · REFERENCE DATA</p><h2 id="reference-library-title">Search {referenceDocuments.length} reference records</h2></div>
+            <div><p className="eyebrow">CATEGORY 00 · REFERENCE DATA</p><h2 id="reference-library-title">Search {referenceDocuments.length} reference records</h2><RecordActivityBadge block urls={referenceDocuments.map((document) => document.url)} /></div>
             <p>CSV exports, workbooks, manifests, research indexes and historical guidance are preserved as direct downloads. Guidance documents are labeled separately from measurements and transaction records.</p>
           </div>
           <div className="reference-summary" aria-label="Reference data audit summary">

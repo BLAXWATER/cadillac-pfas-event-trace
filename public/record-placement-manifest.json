@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "recordCount": 1678,
+  "recordCount": 1698,
   "archiveCount": 13,
   "archives": [
     {
@@ -22,7 +22,7 @@
       "label": "Industrial pretreatment",
       "catalog": "ipp-documents.json",
       "sectionId": "ipp-library-title",
-      "count": 159
+      "count": 177
     },
     {
       "archiveId": "pfas",
@@ -92,7 +92,7 @@
       "label": "Reference data",
       "catalog": "reference-documents.json",
       "sectionId": "reference-library-title",
-      "count": 136
+      "count": 138
     }
   ],
   "records": [
@@ -9150,6 +9150,204 @@
       "size": 1123127
     },
     {
+      "id": "ipp-20261218-02d414511a09",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "December 7 revised Sewer Use Ordinance 2026-12.pdf",
+      "url": "/ipp-docs/ipp-20261218-02d414511a09.pdf",
+      "sha256": "02d414511a09798107e391acb5fb26dc9bbd6f9aa62713554a955208251388b5",
+      "size": 524823
+    },
+    {
+      "id": "ipp-20261218-0545569a1fdb",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "December 7 Council Communication — NEW Sewer Service Ordinance Updates.pdf",
+      "url": "/ipp-docs/ipp-20261218-0545569a1fdb.pdf",
+      "sha256": "0545569a1fdbcc6e5f8c035711e967c02b963723ae7f5b53dfc23e1113e39f4c",
+      "size": 159446
+    },
+    {
+      "id": "ipp-20261218-08c4f69c57ac",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "12 21 26 Resolution to Adopt Ordinance Amending Sewer Service Ordinance(203380745.1).pdf",
+      "url": "/ipp-docs/ipp-20261218-08c4f69c57ac.pdf",
+      "sha256": "08c4f69c57ac2e669d9a0185f5f6df53f07b9047393d96622f468ecbb637dd3b",
+      "size": 243043
+    },
+    {
+      "id": "ipp-20261218-0ac8a59751cc",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "New draft resolution introducing sewer service ordinance.pdf",
+      "url": "/ipp-docs/ipp-20261218-0ac8a59751cc.pdf",
+      "sha256": "0ac8a59751ccfecc731999e2296c1af0a180ae2283f6333051fdce370c30c493",
+      "size": 244783
+    },
+    {
+      "id": "ipp-20261218-160a73f2e6d2",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "City Council meeting minutes.pdf",
+      "url": "/ipp-docs/ipp-20261218-160a73f2e6d2.pdf",
+      "sha256": "160a73f2e6d24e54680edb9c17f92ecc53c8a76ead2449e432d127fcb4a5e583",
+      "size": 238188
+    },
+    {
+      "id": "ipp-20261218-1efc47f8862a",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "Draft resolution introducing sewer service ordinance.pdf",
+      "url": "/ipp-docs/ipp-20261218-1efc47f8862a.pdf",
+      "sha256": "1efc47f8862a4f13e854beb7f5df753306934b864566413d7ed5f4807263f7cb",
+      "size": 244204
+    },
+    {
+      "id": "ipp-20261218-296b69a831aa",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "December 21 Sewer Use Ordinance 2026-12 — proposed adoption version.pdf",
+      "url": "/ipp-docs/ipp-20261218-296b69a831aa.pdf",
+      "sha256": "296b69a831aab725965b5ed2b8c1990c4a2e738ef7a657added3d2f441bda983",
+      "size": 583199
+    },
+    {
+      "id": "ipp-20261218-33a91432593d",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "12 21 26 Notice of Adoption Re_ Sewer Use Ordinance(203381500.1).pdf",
+      "url": "/ipp-docs/ipp-20261218-33a91432593d.pdf",
+      "sha256": "33a91432593def2bd5ab6e4f0de78a63eaf6db2c70586b31c3d3a4c54741c3a3",
+      "size": 155173
+    },
+    {
+      "id": "ipp-20261218-3b189719a379",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "October 19 proposed sewer ordinance.pdf",
+      "url": "/ipp-docs/ipp-20261218-3b189719a379.pdf",
+      "sha256": "3b189719a379f4049f4f8376874d9dd00ecdb6c2fbe053922d4fd98ff5986648",
+      "size": 608272
+    },
+    {
+      "id": "ipp-20261218-3c1b13160640",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "City Council meeting minutes.pdf",
+      "url": "/ipp-docs/ipp-20261218-3c1b13160640.pdf",
+      "sha256": "3c1b13160640e97260c684b8101b9d6e5fda9b3c854740b66bb4dfbf2d608dbb",
+      "size": 277031
+    },
+    {
+      "id": "ipp-20261218-7333ce3e11f9",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "December 21 City Council meeting agenda — sewer ordinance hearing.pdf",
+      "url": "/ipp-docs/ipp-20261218-7333ce3e11f9.pdf",
+      "sha256": "7333ce3e11f98856cc969e9ccb5fbe2907342acb7c349e7bb3fad627d395f8e4",
+      "size": 227553
+    },
+    {
+      "id": "ipp-20261218-794b5d3c8323",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "November 16 City Council meeting minutes — Ordinance 2026-12.pdf",
+      "url": "/ipp-docs/ipp-20261218-794b5d3c8323.pdf",
+      "sha256": "794b5d3c832374d36fb6f8330d8d7c7304c923db3134885c7aeae8199078c244",
+      "size": 302973
+    },
+    {
+      "id": "ipp-20261218-81a1f10803b0",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "Council communication: Leeson Avenue Lift Station Berms.pdf",
+      "url": "/ipp-docs/ipp-20261218-81a1f10803b0.pdf",
+      "sha256": "81a1f10803b0230cb514d71c88183b0267039a7d58777fc903ffcb52af47f1e4",
+      "size": 112516
+    },
+    {
+      "id": "ipp-20261218-90fabd14b8f8",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "Summary of proposed sewer ordinance.pdf",
+      "url": "/ipp-docs/ipp-20261218-90fabd14b8f8.pdf",
+      "sha256": "90fabd14b8f87da014428cc090094d0af04d7bf0b90b3665dcbca440cd9b9554",
+      "size": 432196
+    },
+    {
+      "id": "ipp-20261218-d176b5a5a1db",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "Draft resolution adopting sewer service ordinance.pdf",
+      "url": "/ipp-docs/ipp-20261218-d176b5a5a1db.pdf",
+      "sha256": "d176b5a5a1db07ce9618abedff4544cb5111171a78081327ae4c99e831dbe9bb",
+      "size": 243709
+    },
+    {
+      "id": "ipp-20261218-de43074433ff",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "Draft notice of adoption: Sewer Use Ordinance.pdf",
+      "url": "/ipp-docs/ipp-20261218-de43074433ff.pdf",
+      "sha256": "de43074433ff7a74dd8ebc1fd6e5cbcd479109d94838420a956b2d1f54a4db38",
+      "size": 155435
+    },
+    {
+      "id": "ipp-20261218-df7cc9c3fbc5",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "December 7, 2026 City Council Meeting Minutes.pdf",
+      "url": "/ipp-docs/ipp-20261218-df7cc9c3fbc5.pdf",
+      "sha256": "df7cc9c3fbc5ac5f635c59bc36e4a68dc82a371341180132ca8229e16d46c40d",
+      "size": 185559
+    },
+    {
+      "id": "ipp-20261218-fc4887f0388f",
+      "archiveId": "ipp",
+      "archiveLabel": "Industrial pretreatment",
+      "catalog": "ipp-documents.json",
+      "sectionId": "ipp-library-title",
+      "name": "Council communication: Sewer Use Ordinance Updates.pdf",
+      "url": "/ipp-docs/ipp-20261218-fc4887f0388f.pdf",
+      "sha256": "fc4887f0388f540122d03ca78fb5046297f818aead295d58039bdb4a0bbab55b",
+      "size": 146343
+    },
+    {
       "id": "lab-001-e0ab5f80d29e",
       "archiveId": "lab",
       "archiveLabel": "Lab results & sampling",
@@ -14626,6 +14824,28 @@
       "url": "/reference-data/136-d6661d1949a4.pdf",
       "sha256": "d6661d1949a4093f177e603343eb95a4adac7804c0ae551a18848a77dbd3b1a5",
       "size": 217410
+    },
+    {
+      "id": "reference-20261218-1ebc1f20d579",
+      "archiveId": "reference",
+      "archiveLabel": "Reference data",
+      "catalog": "reference-documents.json",
+      "sectionId": "reference-library-title",
+      "name": "EGLE MiEnviro SSO List — completed discharge report HQN-NX4Y-ZMB09.json",
+      "url": "https://raw.githubusercontent.com/BLAXWATER/cadillac-pfas-event-trace/5a9bfbef5422a2fd9330f7ef6149dc688056bd69/docs/2026-05-19_MiEnviro_HQN-NX4Y-ZMB09_Original_Discharge_Record.json",
+      "sha256": "1ebc1f20d5793c765cc9c50b166643810e6fa07bc937c80d057259be8ec4cb71",
+      "size": 4037
+    },
+    {
+      "id": "reference-20261218-8348491c2895",
+      "archiveId": "reference",
+      "archiveLabel": "Reference data",
+      "catalog": "reference-documents.json",
+      "sectionId": "reference-library-title",
+      "name": "November 2026 Update — Northernaire Plating Superfund site.html",
+      "url": "https://raw.githubusercontent.com/BLAXWATER/cadillac-pfas-event-trace/5cedb0d9d52aa7c848f0b50ad532165a7fabcb6f/docs/2026-11_EPA_Northernaire_Kysor_PFAS_Update_Original.html",
+      "sha256": "8348491c2895df07cb6f6544fb33731c51b8ed63e06863e9b795682ab66a0cb9",
+      "size": 20432
     },
     {
       "id": "001-d8496c7348a6",

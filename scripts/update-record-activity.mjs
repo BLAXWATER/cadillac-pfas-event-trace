@@ -8,7 +8,10 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const output = new URL("../app/record-activity.json", import.meta.url);
 const stable = (value) => JSON.stringify(value, (_, v) => v && !Array.isArray(v) && typeof v === "object"
   ? Object.fromEntries(Object.entries(v).sort(([a], [b]) => a.localeCompare(b))) : v);
-const fingerprint = (record) => createHash("sha256").update(stable(record)).digest("hex");
+const evidenceFields = ["sha256","description","findings","finding","type","originalSourceUrl","sourceUrl","isoDate","date","pages","size","additionalSources"];
+const material = (record) => Object.fromEntries(evidenceFields.filter((field) => record && field in record).map((field) => [field,record[field]]));
+export const materialRecordChange = (before, after) => stable(material(before)) !== stable(material(after));
+const fingerprint = (record) => createHash("sha256").update(stable(material(record))).digest("hex");
 
 export function updateRecordActivity(now = Date.now()) {
   const git = (...args) => execFileSync(process.env.SITES_GIT || "git", args, { cwd: root, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "pipe"] });
@@ -54,44 +57,45 @@ export function updateRecordActivity(now = Date.now()) {
           old = priorCatalog.find((r) => r.id === record.id || activitySourceKey(r.url) === activitySourceKey(record.url)
             || (r.sha256 && r.sha256 === record.sha256));
         }
-        if (!old || stable(record) !== stable(old)) mark(record, at, !old);
+        if (!old || materialRecordChange(old, record)) mark(record, at, !old);
       }
     }
   }
-  // Track changes to original bytes and per-document delivery fixes too.
-  const assetHistory = git("log", "--first-parent", "--reverse", `--since=${since}`, "--format=COMMIT|%H|%cI", "--name-only", "--", "public", "app/source-url.ts");
-  let commit, at;
-  for (const line of assetHistory.split("\n")) {
-    if (line.startsWith("COMMIT|")) { [, commit, at] = line.split("|"); continue; }
-    if (line.startsWith("public/")) {
-      for (const r of current) if (activitySourceKey(r.url) === line.slice(6)) {
-        const entry = records[activitySourceKey(r.url)];
-        if (!entry?.addedAt || Date.parse(entry.addedAt) < Date.parse(at)) mark(r, at, false);
-      }
-    } else if (line === "app/source-url.ts") {
-      const diff = git("diff", `${commit}^`, commit, "--", line);
-      for (const match of diff.matchAll(/^\+\s*"(\/[^"\n]+)":\s*"[a-f0-9]{40}"/gm)) {
-        for (const r of current) if (activitySourceKey(r.url) === match[1]) mark(r, at, false);
-      }
-    }
-  }
+  // Only source-byte changes and material catalog findings count. Delivery remapping alone is not new evidence.
   for (const file of files) {
     const head = new Map(read(file, "HEAD").map((r) => [r.id, r]));
     for (const record of read(file)) {
       const old = head.get(record.id), key = activitySourceKey(record.url);
-      if (!old || stable(record) !== stable(old)) {
+      if (!old || materialRecordChange(old, record)) {
         const prior = previous[key];
         const at = prior?.fingerprint === fingerprint(record) ? (prior.updatedAt ?? prior.addedAt) : new Date(now).toISOString();
         mark(record, at, !old);
       }
     }
   }
+  // Intake records capture the verified original GitHub upload, not the later UI/catalog integration.
+  // A later substantive catalog change remains UPDATED; unchanged original timestamps never restart.
+  const intakeFile = new URL("../app/record-activity-intake.json", import.meta.url);
+  const intake = existsSync(intakeFile) ? JSON.parse(readFileSync(intakeFile,"utf8")).records : [];
+  for (const item of intake) {
+    const record = byId.get(item.id);
+    if (!record) continue;
+    const key = activitySourceKey(record.url);
+    const entry = records[key] ??= {};
+    entry.addedAt = item.addedAt;
+  }
   for (const [key, entry] of Object.entries(records)) {
     if (Math.max(Date.parse(entry.addedAt ?? "") || 0, Date.parse(entry.updatedAt ?? "") || 0) <= now - ACTIVITY_WINDOW_MS) { delete records[key]; continue; }
     const record = current.find((r) => activitySourceKey(r.url) === key);
     entry.fingerprint = fingerprint(record);
+    const known = previous[key];
+    // Preserve prior timestamps for stable, unchanged source content rather than resetting on build.
+    if (known?.fingerprint === entry.fingerprint) {
+      if (known.addedAt && entry.addedAt) entry.addedAt = known.addedAt;
+      if (known.updatedAt && entry.updatedAt) entry.updatedAt = known.updatedAt;
+    }
   }
-  const content = JSON.stringify({ basis: "Site record/source change history; not historical document dates. Five rolling 24-hour days.", records: Object.fromEntries(Object.entries(records).sort()) }, null, 2) + "\n";
+  const content = JSON.stringify({ basis: "Site record/source change history; not historical document dates. Fifteen rolling 24-hour days.", records: Object.fromEntries(Object.entries(records).sort()) }, null, 2) + "\n";
   if (!existsSync(output) || readFileSync(output, "utf8") !== content) writeFileSync(output, content);
   console.log(`Record activity: ${Object.keys(records).length} recent source records.`);
 }

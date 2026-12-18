@@ -1,0 +1,50 @@
+[
+  {
+    "title": "December 7, 2026 City Council Meeting Minutes.pdf",
+    "document_date": "2026-12-07",
+    "retrieved_date": "2026-12-18",
+    "source": "City of Cadillac",
+    "original_source_url": "https://www.cadillac-mi.net/AgendaCenter/ViewFile/Item/7827?fileID=5526",
+    "repository_path": "public/ipp-docs/ipp-20261218-df7cc9c3fbc5.pdf",
+    "size_bytes": 185559,
+    "sha256": "df7cc9c3fbc5ac5f635c59bc36e4a68dc82a371341180132ca8229e16d46c40d",
+    "pages": 6,
+    "status": "City Council minutes; appearing as an attachment for December 21; records water connection grant and reintroduction vote."
+  },
+  {
+    "title": "12 21 26 Resolution to Adopt Ordinance Amending Sewer Service Ordinance(203380745.1).pdf",
+    "document_date": "2026-12-21",
+    "retrieved_date": "2026-12-18",
+    "source": "City of Cadillac",
+    "original_source_url": "https://www.cadillac-mi.net/AgendaCenter/ViewFile/Item/7830?fileID=5529",
+    "repository_path": "public/ipp-docs/ipp-20261218-08c4f69c57ac.pdf",
+    "size_bytes": 243043,
+    "sha256": "08c4f69c57ac2e669d9a0185f5f6df53f07b9047393d96622f468ecbb637dd3b",
+    "pages": 3,
+    "status": "Advance proposed Resolution 2026-3675; blank attendance, mover, vote and signature fields. Not completed adoption."
+  },
+  {
+    "title": "12 21 26 Notice of Adoption Re_ Sewer Use Ordinance(203381500.1).pdf",
+    "document_date": "2026-12-21",
+    "retrieved_date": "2026-12-18",
+    "source": "City of Cadillac",
+    "original_source_url": "https://www.cadillac-mi.net/AgendaCenter/ViewFile/Item/7830?fileID=5531",
+    "repository_path": "public/ipp-docs/ipp-20261218-33a91432593d.pdf",
+    "size_bytes": 155173,
+    "sha256": "33a91432593def2bd5ab6e4f0de78a63eaf6db2c70586b31c3d3a4c54741c3a3",
+    "pages": 4,
+    "status": "Advance proposed notice; prefilled past tense does not establish adoption on December 21, which is future as of retrieval."
+  },
+  {
+    "title": "EGLE MiEnviro SSO List \u2014 completed discharge report HQN-NX4Y-ZMB09",
+    "document_date": "2026-05-19",
+    "retrieved_date": "2026-12-18",
+    "source": "Michigan EGLE MiEnviro",
+    "original_source_url": "https://mienviro.michigan.gov/ncore/ss/ssolist?queryParams=%7B%22filter%22%3A%5B%7B%22submissionId%22%3A%22-8628365221256519685%22%7D%5D%2C%22top%22%3A50%7D",
+    "repository_path": "docs/2026-05-19_MiEnviro_HQN-NX4Y-ZMB09_Original_Discharge_Record.json",
+    "size_bytes": 4037,
+    "sha256": "1ebc1f20d5793c765cc9c50b166643810e6fa07bc937c80d057259be8ec4cb71",
+    "pages": "",
+    "status": "Completed source database record; original HTTP response JSON, decompressed without reserialization; received May 19, 2026, date of public posting not established."
+  }
+]

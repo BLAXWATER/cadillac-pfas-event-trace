@@ -1,0 +1,7 @@
+# 2010 historical AllMax reference
+- Source: Citizens Research Council of Michigan, *Benchmarking the City of Manistee*, Report 365, October 2010; original publication served by City of Manistee document center item 2492.
+- Source URL: https://www.manisteemi.gov/DocumentCenter/View/2492/Benchmarking-the-City-of-Manistee?bidId=
+- Publication index: https://crcmich.org/PUBLICAT/2010s/2010LIST.HTM
+- Original PDF: 98 physical PDF pages, 3,774,054 bytes, SHA-256 b938fe8d2404b4db0a7a3d6c199eddeba1f02748973c85d385133ce7a42cb261. Retrieved December 18, 2026. PDF page 3 identifies report number/date; PDF page 64 (printed page 54) describes the peer-city computerized maintenance management system survey and identifies Cadillac with Operator 10 and the spelling "Antoro". Historical evidence of named software use in the water/wastewater benchmarking context; not a Cadillac WWTP database export, not proof of any specific measurement or surviving record. The 2018 Cadillac Water Asset Management Program provides later corroboration. The 2026 Council staff communication separately states AllMax use since 2000.
+- Retrieval lead: seek the original Cadillac peer-survey response / underlying supporting records, and authentic existing exports and backup/migration records through properly authorized release.
+- No duplicate archived or modified source: original retrieved intact; compared title and SHA-256 against current site catalog.

@@ -1,0 +1,32 @@
+{
+  "new_original": {
+    "filename": "Cadillac_2018-03-19_Council_Packet_Original_Item_1035.pdf",
+    "sha256": "d0bb4dc55b984cefe040ebecbe7d90c7a3d0faab347a6d6743bf40f4ca6eb334",
+    "bytes": 7955996,
+    "pages": 190,
+    "doc_date": "2018-03-19",
+    "retrieved": "2026-12-18",
+    "source_url": "https://www.cadillac-mi.net/ArchiveCenter/ViewFile/Item/1035",
+    "source_pages": [
+      122,
+      124
+    ],
+    "source_scope": "City Water Asset Management Program, municipal drinking water; historical AllMax Antero reference; not a WWTP database export."
+  },
+  "existing_original": {
+    "filename": "CA Cadillac WWTP IPP Annual Report 2010.pdf",
+    "sha256": "17b0693232f3a7a14cafbb4a97819d119143fc4ca58436c89824a1a01b6b04e1",
+    "existing_source_url": "https://raw.githubusercontent.com/BLAXWATER/cadillac-pfas-event-trace/main/public/npdes-docs/035-17b0693232f3.pdf",
+    "source_pages": [
+      6,
+      13,
+      14,
+      15,
+      18,
+      21,
+      24,
+      25
+    ],
+    "scope": "Existing original retained unchanged; no duplicate upload; newly documented findings."
+  }
+}
